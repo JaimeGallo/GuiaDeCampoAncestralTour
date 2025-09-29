@@ -181,7 +181,7 @@ const Footer = () => {
           className="py-6 border-t border-gray-700 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0"
         >
           <p className="text-gray-400 text-sm">
-            © 2024 Campo Ancestral Tour. Todos los derechos reservados.
+            © 2025 Campo Ancestral Tour. Todos los derechos reservados.
           </p>
           <div className="flex items-center space-x-2 text-gray-400 text-sm">
             <span>Hecho con</span>
