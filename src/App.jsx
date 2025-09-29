@@ -6,6 +6,7 @@ import Home from "./pages/Home";
 import PuebloDetail from "./pages/PuebloDetail";
 import Contact from "./pages/Contact";
 import Blog from "./pages/Blog";
+import QueBuscamos from "./pages/QueBuscamos";
 import { CartProvider } from "./context/CartContext";
 import ErrorBoundary from "./components/common/ErrorBoundary";
 import CartModal from "./components/common/CartModal";
@@ -29,6 +30,7 @@ function App() {
             >
               <Routes>
                 <Route path="/" element={<Home />} />
+                <Route path="/que-buscamos" element={<QueBuscamos />} />
                 <Route path="/pueblo/:puebloName" element={<PuebloDetail />} />
                 <Route path="/contacto" element={<Contact />} />
                 <Route path="/blog" element={<Blog />} />

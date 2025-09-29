@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Play, Star, Users, MapPin, ChevronDown } from "lucide-react";
 import { Link } from "react-router-dom";
-import FondoImage from "../../assets/images/gallery/fondo.png";
+import FondoImage from "../../assets/images/gallery/ACEQUIA.png";
 
 const Hero = () => {
   const stats = [
@@ -25,8 +25,9 @@ const Hero = () => {
             backgroundImage: `url(${FondoImage})`,
           }}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-black/10" />
-        <div className="absolute inset-0 bg-gradient-to-br from-primary-800/20 via-transparent to-secondary-500/10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-black/10" />
+        <div className="absolute inset-0 bg-gradient-to-br from-black/40 via-black/10 to-black/20" />
+        <div className="absolute inset-0 bg-black/20" />
       </div>
 
       {/* Natural Floating Elements */}
@@ -86,10 +87,10 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.3 }}
             className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6"
           >
-            <span className="block text-white drop-shadow-2xl">
+            <span className="block text-white drop-shadow-2xl font-bold">
               Guía al Campo
             </span>
-            <span className="block text-white/95 drop-shadow-xl mt-2">
+            <span className="block text-white drop-shadow-2xl mt-2 font-bold">
               Ancestral Tour
             </span>
           </motion.h1>
@@ -99,10 +100,12 @@ const Hero = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="text-lg md:text-xl lg:text-2xl mb-8 text-white/90 max-w-3xl mx-auto leading-relaxed drop-shadow-lg"
+            className="text-lg md:text-xl lg:text-2xl mb-8 text-white max-w-3xl mx-auto leading-relaxed drop-shadow-2xl font-medium"
           >
-            Descubre la magia de nuestros pueblos ancestrales a través de
-            experiencias auténticas que conectan tradición, naturaleza y cultura
+            Somos un aliado estratégico que apoya los productores campesinos,
+            agregando valor a su labor por medio del desarrollo del Agroturismo.
+            Implementamos estrategías para llevar sus productos y servicios a
+            nuevos mercados. "LOS MEJORES SOUVENIRS PROVIENEN DEL CAMPO"
           </motion.p>
 
           {/* CTA Buttons */}

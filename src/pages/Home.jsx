@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import Hero from "../components/sections/Hero";
-import WhyChooseUs from "../components/sections/WhyChooseUs";
-import PueblosSection from "../components/sections/PueblosSection";
+import Agroturismo from "../components/sections/Agroturismo";
+import ComprasParaElMercado from "../components/sections/ComprasParaElMercado";
 import Testimonials from "../components/sections/Testimonials";
 import PlanYourTrip from "../components/sections/PlanYourTrip";
 import BlogSection from "../components/sections/BlogSection";
@@ -13,11 +13,11 @@ const Home = () => {
       <div id="inicio">
         <Hero />
       </div>
-      <div id="experiencias">
-        <WhyChooseUs />
+      <div id="agroturismo">
+        <Agroturismo />
       </div>
-      <div id="pueblos">
-        <PueblosSection />
+      <div id="compras-para-el-mercado">
+        <ComprasParaElMercado />
       </div>
       <div id="testimonials">
         <Testimonials />
