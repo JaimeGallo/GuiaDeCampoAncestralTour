@@ -22,8 +22,7 @@ const Header = () => {
 
   const navItems = [
     { name: "Inicio", path: "/#inicio", type: "section" },
-    { name: "Pueblos", path: "/#pueblos", type: "section" },
-    { name: "Experiencias", path: "/#experiencias", type: "section" },
+    { name: "Que Buscamos", path: "/que-buscamos", type: "route" },
     { name: "Blog", path: "/blog", type: "route" },
     { name: "Contacto", path: "/contacto", type: "route" },
   ];
